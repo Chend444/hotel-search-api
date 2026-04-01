@@ -1,0 +1,9 @@
+{
+  "query": {
+    "ski_site": 1,
+    "from_date": "03/04/2025",
+    "to_date": "03/11/2025",
+    "group_size": 4
+  }
+}
+
